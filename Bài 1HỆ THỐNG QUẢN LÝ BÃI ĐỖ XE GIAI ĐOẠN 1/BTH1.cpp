@@ -15,13 +15,13 @@ public:
     phuong_tien();
     phuong_tien(int ma, string loai, int gio, int tg);
 
-    int lay_ma_xe() const;
-    string lay_loai_xe() const;
-    double lay_phi() const;
+    int lay_ma_xe() ;
+    string lay_loai_xe() ;
+    double lay_phi() ;
     
     void nhap();
     double tinh_phi();
-    void hien_thi() const;
+    void hien_thi() ;
 };
 
 phuong_tien::phuong_tien() {
@@ -40,9 +40,9 @@ phuong_tien::phuong_tien(int ma, string loai, int gio, int tg) {
     phi_do = 0.0;
 }
 
-int phuong_tien::lay_ma_xe() const { return ma_xe; }
-string phuong_tien::lay_loai_xe() const { return loai_xe; }
-double phuong_tien::lay_phi() const { return phi_do; }
+int phuong_tien::lay_ma_xe()  { return ma_xe; }
+string phuong_tien::lay_loai_xe()  { return loai_xe; }
+double phuong_tien::lay_phi()  { return phi_do; }
 
 void phuong_tien::nhap() {
     cout << "Nhap ma xe: ";
